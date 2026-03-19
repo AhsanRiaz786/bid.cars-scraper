@@ -1,0 +1,35 @@
+# Environment
+.env
+*.pyc
+__pycache__/
+venv/
+env/
+ENV/
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output
+*.csv
+*.json.backup
+discovered_lot_ids.txt
+
+# Temporary
+temp/
+tmp/

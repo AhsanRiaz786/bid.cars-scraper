@@ -1,0 +1,9 @@
+# Core dependencies
+asyncpg==0.29.0
+curl-cffi==0.6.2
+beautifulsoup4==4.12.2
+lxml==4.9.3
+python-dotenv==1.0.0
+
+# Optional but recommended
+coloredlogs==15.0.1
